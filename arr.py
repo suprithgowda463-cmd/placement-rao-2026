@@ -1,0 +1,13 @@
+arr = [10,20,40,50]
+arr.insert(2,30)
+print("After inserting 30 at index 2:", arr)
+arr.append(60)
+print("After appending 60:", arr)
+arr.remove(30)
+print("After removing 30:", arr)
+arr.pop(1)
+print("After popping element at index 1:", arr)
+arr.sort()
+print("After sorting the array:", arr)
+arr.reverse()
+print("After reversing the array:", arr)
